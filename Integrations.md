@@ -1,7 +1,7 @@
 # Overview
 If a project uses Bullet Train to identify their users, we actually get a lot of data that could be integrated elsewhere. This could suddenly makes us a competitor to people like Segment, as well as others. 
 
-Segments could be used to turbo-charge these integrations with more interesting / powerful data. 
+[Segments](Segments) could be used to turbo-charge these integrations with more interesting / powerful data. 
 
 # Use Cases
 
