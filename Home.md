@@ -2,4 +2,4 @@
 
 [Segments](Segments)
 
-Integrations
+[Integrations](Integrations)
