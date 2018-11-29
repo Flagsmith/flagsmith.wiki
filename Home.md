@@ -1,5 +1,5 @@
 # Feature / Spec Discussions
 
-Segments
+[Segments](Segments)
 
 Integrations
